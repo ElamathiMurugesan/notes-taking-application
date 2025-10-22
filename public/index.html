@@ -1,0 +1,53 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note Taking App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 My Notes</h1>
+            <div class="header-controls">
+                <input type="text" id="searchInput" placeholder="Search notes...">
+                <button id="newNoteBtn">+ New Note</button>
+            </div>
+        </header>
+
+        <div class="notes-container">
+            <div class="sidebar">
+                <div class="note-form" id="noteForm">
+                    <input type="text" id="noteTitle" placeholder="Note title">
+                    <textarea id="noteContent" placeholder="Start writing..."></textarea>
+                    <div class="form-controls">
+                        <input type="text" id="noteTags" placeholder="Tags (comma separated)">
+                        <select id="noteCategory">
+                            <option value="General">General</option>
+                            <option value="Work">Work</option>
+                            <option value="Personal">Personal</option>
+                            <option value="Ideas">Ideas</option>
+                        </select>
+                        <label>
+                            <input type="checkbox" id="notePinned"> Pin note
+                        </label>
+                    </div>
+                    <div class="form-buttons">
+                        <button id="saveNoteBtn">Save Note</button>
+                        <button id="cancelBtn">Cancel</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="notes-list" id="notesList">
+                <!-- Notes will be dynamically loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
